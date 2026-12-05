@@ -31,7 +31,7 @@ package {
 // `write_byte` -- because the branch adding them could not be tagged until sysl 0.0.38 existed for
 // it to compile against.
 dependencies {
-  pico2 { git = "github.com/sysl-lang/pico2", version = "0.0.11" }
+  pico2 { git = "github.com/sysl-lang/pico2", version = "0.0.12" }
   ogol  { git = "github.com/sysl-lang/ogol",  version = "0.3.5" }
 }
 
