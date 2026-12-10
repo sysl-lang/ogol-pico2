@@ -28,15 +28,15 @@ import sysl.time.DurationUnits
 @export("main")
 boot() -> int =
     if !init()
-        print("the board did not start")
+        println("the board did not start")
         return 1
 
     // A board prints into nowhere until a host attaches, because the SDK discards stdio output with
     // no reader — so the banner is written after this and not before.
     wait_for_terminal()
 
-    print("Ogol on a Raspberry Pi Pico 2 W. Type a line.")
-    print("")
+    println("Ogol on a Raspberry Pi Pico 2 W. Type a line.")
+    println("")
 
     var input = console_in()
     var output = console_out()
@@ -48,7 +48,7 @@ boot() -> int =
     // `session` returns when `bye` is typed, and a board has nowhere to return *to*. A hosted console
     // falls out of `main` and the process ends; here `crt0` would run off the end of the world, so the
     // request is answered rather than obeyed.
-    print("nothing to leave to — reset the board")
+    println("nothing to leave to — reset the board")
 
     loop
         sleep(1.s)
